@@ -26,6 +26,6 @@ Copy this folder into your agent's skills folder. For Claude Code, that is `~/.c
 
 ## Status
 
-Early version. The log script has been tested on sample log entries in PowerShell 7 only, not yet on real device logs or in Windows PowerShell 5.1.
+Early version. The log script has been tested on sample log entries in Windows PowerShell 5.1 and PowerShell 7, but not yet on real device logs.
 
 Logs can contain usernames, device names and tenant IDs. Remove them before sharing.
